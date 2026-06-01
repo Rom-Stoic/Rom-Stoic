@@ -1,13 +1,12 @@
-## Hi there 👋
-
 # About Me
 
 I am Rom, an undergraduate student from School of Psychological and Cognitive Sciences, Peking University.
 
 # My Interests
 
-- I'm currently working on the interdisciplinary field: AI+Psychology.
-- I'm currently exploring the hypothesis generation of both human and LLM.
+- Cognitive Neuroscience.
+- Theoretical Neuroscience.
+- Brain-inspired Intelligence.
 
   
 # Fun Fact
