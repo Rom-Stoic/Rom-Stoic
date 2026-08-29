@@ -8,10 +8,6 @@ I am Rom, an undergraduate student from School of Psychological and Cognitive Sc
 - Theoretical Neuroscience.
 - Brain-inspired Intelligence.
 
-  
-# Fun Fact
-
-I studied in School of Mathematical Sciences for one year and changed my major to psychology.
 
 <!--
 **Rom-Stoic/Rom-Stoic** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
