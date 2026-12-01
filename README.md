@@ -6,7 +6,6 @@ I am Rom, an undergraduate student from School of Psychological and Cognitive Sc
 
 - Cognitive Neuroscience.
 - Theoretical Neuroscience.
-- Brain-inspired Intelligence.
 
 
 <!--
